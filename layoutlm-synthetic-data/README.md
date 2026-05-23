@@ -4,6 +4,8 @@ A production-tested pipeline for generating synthetic document images with Layou
 
 Built to finetune [microsoft/layoutlm-base-uncased](https://huggingface.co/microsoft/layoutlm-base-uncased) for token-level field extraction from identity and structured documents.
 
+> **Deep dive:** [Finetuning LayoutLMv1 Without a Single Real Document](https://medium.com/urtentic/finetuning-layoutlmv1-without-a-single-real-document) — the full technical writeup on Medium covering the design decisions, augmentation strategy, and OCR simulation behind this pipeline.
+
 ---
 
 ## Why synthetic data?
