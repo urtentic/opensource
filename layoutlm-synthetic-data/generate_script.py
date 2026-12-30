@@ -75,7 +75,7 @@ class DataGenerator:
     def generate_license_number(self, config):
         """Generate a random license number based on document type"""
         if self.doc_type_name == 'voters_card':
-            # Format: INC2 2000 0001 1779 635
+            # Format: AB12 3456 0078 9012 345
             prefix = ''.join(random.choices(string.ascii_uppercase + string.digits, k=4))
             part1 = random.randint(1000, 9999)
             part2 = random.randint(1, 9999)
